@@ -1,0 +1,11 @@
+Field,Value
+tenant_id,demo
+sensor_id,cam-001
+plant_id,plant-A
+source,upload
+timestamp,2026-02-27 01:05:11.343537
+_id,69a0edc72bec544d42f7da97
+analysis.classification,moderately_polluted
+analysis.confidence,0.75
+analysis.turbidity_estimate_ntu,6.58
+analysis.brightness_ratio,0.342
